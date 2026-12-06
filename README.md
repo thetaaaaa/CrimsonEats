@@ -1,6 +1,6 @@
 # 🎓 Free Food at Harvard — Next 7 Days
 
-> **December 5 – December 12, 2026** &nbsp;·&nbsp; Auto-updated daily via GitHub Actions &nbsp;·&nbsp; Last updated: **2026-12-05 15:58 ET**
+> **December 6 – December 13, 2026** &nbsp;·&nbsp; Auto-updated daily via GitHub Actions &nbsp;·&nbsp; Last updated: **2026-12-06 15:58 ET**
 
 ---
 
@@ -12,7 +12,12 @@ https://raw.githubusercontent.com/thetaaaaa/CrimsonEats/main/events.ics
 
 ---
 
-*No food events found for the next 7 days. Check back tomorrow!*
+## Sunday, December 6
+
+| Time | Event | Food | Location | Source |
+|------|-------|------|----------|--------|
+| 10:00 AM – 12:00 PM | [Winter Family Holiday Crafts](https://hls.harvard.edu/events/winter-family-holiday-crafts/) | ng of free holiday crafts and refreshments | [Harvard Law School](https://www.google.com/maps/search/Harvard+Law+School,+Cambridge,+MA) | HLS |
+
 ---
 
 **Sources monitored:**
