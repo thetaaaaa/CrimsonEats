@@ -1,6 +1,6 @@
 # 🎓 Free Food at Harvard — Next 7 Days
 
-> **December 7 – December 14, 2026** &nbsp;·&nbsp; Auto-updated daily via GitHub Actions &nbsp;·&nbsp; Last updated: **2026-12-07 21:39 ET**
+> **December 8 – December 15, 2026** &nbsp;·&nbsp; Auto-updated daily via GitHub Actions &nbsp;·&nbsp; Last updated: **2026-12-08 18:49 ET**
 
 ---
 
@@ -12,7 +12,12 @@ https://raw.githubusercontent.com/thetaaaaa/CrimsonEats/main/events.ics
 
 ---
 
-*No food events found for the next 7 days. Check back tomorrow!*
+## Tuesday, December 8
+
+| Time | Event | Food | Location | Source |
+|------|-------|------|----------|--------|
+| 10:00 AM – 12:00 PM | [Study Break: Coffee Cart, Sasha, and Crafts!](https://hls.harvard.edu/events/study-break-coffee-cart-sasha-and-crafts/) | Espresso Dave’s coffee cart will serve complimentary drinks, crafts will be available, and Sasha the dog will be in attendance | [Harvard Law School](https://www.google.com/maps/search/Harvard+Law+School,+Cambridge,+MA) | HLS |
+
 ---
 
 **Sources monitored:**
